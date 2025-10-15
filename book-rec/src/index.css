@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* App-wide light background similar to the reference UI */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
